@@ -1,6 +1,6 @@
-# 🏠 [App Name] — Property Management Tracker
+# 🏠 MendMate — Property Maintenance Management Tracker
 
-> **Project name:** [App Name] (working title: Property Management Tracker). Final name to be confirmed before prototype launch.
+> **MIT 107: Property Maintenance Management:** MendMate (working title: Property Management Tracker). Final name to be confirmed before prototype launch.
 
 A simple maintenance management platform that helps tenants report property issues and gives property agents a clear way to review, prioritise and resolve them.
 
