@@ -8,6 +8,19 @@ The goal is to keep maintenance requests organised, make their progress easy to 
 
 ---
 
+## 💻 Run the Frontend
+
+The static frontend is in `frontend/` and uses Supabase Auth and the Supabase JavaScript client to call the endpoints represented in `Backend_tools/Property Maintenance Management.postman_collection.json`.
+
+1. In `frontend/supabase-config.js`, set `SUPABASE_URL` to your Supabase project URL (the collection's `{{base_url}}`) and `SUPABASE_ANON_KEY` to the project's publishable/anon key (the collection's `{{api_key}}`). These values are not included in the collection. Never use a `service_role` or secret key in browser code.
+2. Apply `Backend_tools/property_maintenance_supabase_setup.sql` to the Supabase project and ensure the `public` schema is exposed through the Data API.
+3. Run `node server.js` from the repository root, then visit `http://localhost:3000`. The included Node.js server uses only built-in modules; no dependency installation is needed. You can also use `npm start` where npm scripts are enabled.
+4. Create tenant accounts from the sign-in page. Agent accounts must be created and promoted to the `AGENT` role by an administrator as described in the SQL setup script.
+
+The application routes are `/login`, `/tenant/dashboard`, `/tenant/issues/new`, `/agent/dashboard` and `/issues/:id`. The frontend uses the project API's tenant and agent dashboard views and relies on Supabase row-level security for access control. Supabase email-confirmation settings may require a new tenant to confirm their address before signing in.
+
+---
+
 ## ✨ Features
 
 ### For tenants
@@ -123,8 +136,8 @@ This section records the testing carried out before the prototype is presented o
 | Test area | What will be checked | Test date | Result | Notes / fixes |
 |---|---|---|---|---|
 | Login & authentication | Valid and invalid login attempts; correct dashboard displayed for each role. | 26/11/2026 | [PASS] | Three seeded users can log in properly, bounced back when it is not correct credentials. Register also works. Tenant and agent are directed to correct dashboard accordingly |
-| Tenant issue submission | Required fields, successful issue creation, automatic `OPEN` status and date logged. | [DD/MM/YYYY] | [Pending / Pass / Fail] | [Add notes] |
-| Tenant access control | Tenant can view their own requests but cannot access another tenant's requests. | [DD/MM/YYYY] | [Pending / Pass / Fail] | [Add notes] |
+| Tenant issue submission | Required fields, successful issue creation, automatic `OPEN` status and date logged. | [27/11/2026] | [Pending] | [Validation worked correctly, issues were successfully created, OPEN status and date logged automatically. Minor observation: Property Address field is read-only but remains unpopulated.] |
+| Tenant access control | Tenant can view their own requests but cannot access another tenant's requests. | [27/11/2026] | [ Pass ] | [Tenant could only access and view their own maintenance requests. No unauthorised access to other tenant requests was observed.] |
 | Agent access control | Agent can view and manage only the requests assigned to them. | [DD/MM/YYYY] | [Pending / Pass / Fail] | [Add notes] |
 | Priority & status workflow | Agent can assign priority and move an issue through `OPEN` → `IN_PROGRESS` → `RESOLVED` in the intended order. | [DD/MM/YYYY] | [Pending / Pass / Fail] | [Add notes] |
 | Resolution history | `dateResolved` and `lastUpdated` are recorded correctly; resolved issues are read-only. | 26/11/2026 | [PASS] | Fix issue #13, now dates on dateRosolved and dateUpdated are working correctly |
