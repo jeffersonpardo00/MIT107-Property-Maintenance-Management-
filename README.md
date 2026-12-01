@@ -1,6 +1,6 @@
-# 🏠 [App Name] — Property Management Tracker
+# 🏠 MendMate — Property Maintenance Management Tracker
 
-> **Project name:** [App Name] (working title: Property Management Tracker). Final name to be confirmed before prototype launch.
+> **MIT 107: Property Maintenance Management:** MendMate (working title: Property Management Tracker). Final name to be confirmed before prototype launch.
 
 A simple maintenance management platform that helps tenants report property issues and gives property agents a clear way to review, prioritise and resolve them.
 
@@ -138,8 +138,8 @@ This section records the testing carried out before the prototype is presented o
 | Login & authentication | Valid and invalid login attempts; correct dashboard displayed for each role. | 26/11/2026 | [PASS] | Three seeded users can log in properly, bounced back when it is not correct credentials. Register also works. Tenant and agent are directed to correct dashboard accordingly |
 | Tenant issue submission | Required fields, successful issue creation, automatic `OPEN` status and date logged. | [27/11/2026] | [Pending] | [Validation worked correctly, issues were successfully created, OPEN status and date logged automatically. Minor observation: Property Address field is read-only but remains unpopulated.] |
 | Tenant access control | Tenant can view their own requests but cannot access another tenant's requests. | [27/11/2026] | [ Pass ] | [Tenant could only access and view their own maintenance requests. No unauthorised access to other tenant requests was observed.] |
-| Agent access control | Agent can view and manage only the requests assigned to them. | [DD/MM/YYYY] | [Pending / Pass / Fail] | [Add notes] |
-| Priority & status workflow | Agent can assign priority and move an issue through `OPEN` → `IN_PROGRESS` → `RESOLVED` in the intended order. | [DD/MM/YYYY] | [Pending / Pass / Fail] | [Add notes] |
+| Agent access control | Agent can view and manage only the requests assigned to them. | 01/12/2026 | Pass| Agents only see the issues assigned to them. Note: Agents can take issues from different tenants at different addresses. |
+| Priority & status workflow | Agent can assign priority and move an issue through `OPEN` → `IN_PROGRESS` → `RESOLVED` in the intended order. | 29/11/2026 | Pass | Agent are able to move the issue thought the stages provided that the priority is set|
 | Resolution history | `dateResolved` and `lastUpdated` are recorded correctly; resolved issues are read-only. | 26/11/2026 | [PASS] | Fix issue #13, now dates on dateRosolved and dateUpdated are working correctly |
 | Input validation & security | Missing or invalid input is handled; role restrictions work; database input is handled safely. | [DD/MM/YYYY] | [Pending / Pass / Fail] | [Add notes] |
 | Usability & compatibility | Navigation, readability and layout on the browsers and devices selected for testing. | 26/11/2026 | [PASS] | Check all button and links, all are working properly. Missing field is also handled. |
