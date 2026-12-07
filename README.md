@@ -7,6 +7,17 @@ A simple maintenance management platform that helps tenants report property issu
 The goal is to keep maintenance requests organised, make their progress easy to follow, and preserve a clear record of completed work.
 
 ---
+
+## 🎥 Project Presentation
+
+You can watch the MendMate project presentation and demonstration through the YouTube video below.
+
+**Video Presentation:** https://www.youtube.com/watch?v=jMVwc9qp21M
+
+The presentation provides an overview of the project's objectives, application design, key features, technical implementation and maintenance management workflow.
+
+> **Note:** This video demonstrates the current version of the MendMate academic prototype, including its main functionality and intended user workflows.
+
 ## 🌐 Access the Live Prototype
 
 You can access the MendMate prototype directly through the deployed [GitHub Pages] website without downloading or installing the project.
@@ -370,7 +381,8 @@ Not all OWASP categories are equally applicable to this prototype. Testing there
 - **Final test date:** 02/12/2026
 - **Outstanding issues:** None, pending v2 of the prototype design.
 - **Release:** v1 - Public Testing Prototype at https://tinyurl.com/hk24tz67
-- **Reviewed by:** Chandra Muliawan, Jefferson Pardo, and Manasa Vidya
+- **Video Demo & Presentation:**  Watch our presentation at https://www.youtube.com/watch?v=jMVwc9qp21M 
+- **Reviewed by:** Chandra Muliawan, Manasa Vidya, and Jefferson Pardo.
 
 ---
 
